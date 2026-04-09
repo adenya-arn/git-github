@@ -1,0 +1,27 @@
+#include <iostream>
+using namespace std;
+
+// function to calculate area
+double getArea(double side) {
+    return side * side;
+}
+
+// function to calculate perimeter
+double getPerimeter(double side) {
+    return 4 * side;
+}
+
+int main() {
+    double side;
+
+    cout << "Enter the side length of the square: ";
+    cin >> side;
+
+    double area = getArea(side);
+    double perimeter = getPerimeter(side);
+
+    cout << "Area = " << area << endl;
+    cout << "Perimeter = " << perimeter << endl;
+
+    return 0;
+}
